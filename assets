@@ -1,0 +1,50 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 120 120"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Universalism Logo</title>
+
+  <desc id="desc">
+    Two rings surrounding a central point,
+    symbolizing unity and shared humanity.
+  </desc>
+
+  <!-- Outer circle -->
+  <circle
+    cx="60"
+    cy="60"
+    r="49"
+    fill="#102b46"
+    stroke="#15966e"
+    stroke-width="5"
+  />
+
+  <!-- Inner circle -->
+  <circle
+    cx="60"
+    cy="60"
+    r="31"
+    fill="none"
+    stroke="#e77ba8"
+    stroke-width="4"
+  />
+
+  <!-- Central point -->
+  <circle
+    cx="60"
+    cy="60"
+    r="11"
+    fill="#15966e"
+  />
+
+  <!-- Four directions -->
+  <path
+    d="M60 5v18 M60 97v18 M5 60h18 M97 60h18"
+    stroke="#ffffff"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+</svg>
