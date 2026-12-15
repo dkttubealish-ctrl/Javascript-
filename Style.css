@@ -140,7 +140,7 @@ img {
 }
 
 .primary-nav .nav-cta:hover {
-  color: white;
+  color: green;
   background: var(--green-dark);
 }
 
@@ -149,7 +149,7 @@ img {
 .menu-toggle {
   display: green;
   border: 0;
-  background: transparent;
+  background: green;
   padding: 8px;
   cursor: pointer;
 }
